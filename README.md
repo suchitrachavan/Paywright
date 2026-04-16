@@ -6,3 +6,4 @@ Techlonology stack :
 3) Playwright
 4) Docker
 5) Kubernetes
+6) GenAI
