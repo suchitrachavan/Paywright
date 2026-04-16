@@ -1,0 +1,22 @@
+{
+  "home": {
+    "pageTitle": "Playwright",
+    "buttons": [
+      {
+        "name": "Get Started",
+        "expectedNavigation": true
+      }
+    ],
+    "elements": [
+      {
+        "name": "Installation",
+        "type": "link",
+        "expectedVisible": true
+      }
+    ]
+  },
+  "navigation": {
+    "homeUrl": "https://playwright.dev/",
+    "installationLink": "//a[text()='Installation']"
+  }
+}

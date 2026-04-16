@@ -1,0 +1,37 @@
+{
+  "posts": {
+    "getPost": {
+      "endpoint": "/posts/1",
+      "method": "GET",
+      "expectedStatus": 200,
+      "expectedKeys": ["id", "title", "body", "userId"]
+    },
+    "createPost": {
+      "endpoint": "/posts",
+      "method": "POST",
+      "expectedStatus": 201,
+      "payload": {
+        "title": "hello",
+        "body": "combined framework",
+        "userId": 1
+      },
+      "expectedKeys": ["id", "title", "body", "userId"]
+    }
+  },
+  "comments": {
+    "getComment": {
+      "endpoint": "/comments/1",
+      "method": "GET",
+      "expectedStatus": 200,
+      "expectedKeys": ["postId", "id", "name", "email", "body"]
+    }
+  },
+  "users": {
+    "getUser": {
+      "endpoint": "/users/1",
+      "method": "GET",
+      "expectedStatus": 200,
+      "expectedKeys": ["id", "name", "email", "username"]
+    }
+  }
+}

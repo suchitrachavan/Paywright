@@ -1,0 +1,22 @@
+{
+  "name": "playwright-cucumber-combined",
+  "version": "1.0.0",
+  "description": "Cucumber + Playwright browser and API framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "HEADLESS=false cucumber-js",
+    "test:headless": "HEADLESS=true cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.8.0",
+    "@types/node": "^25.6.0",
+    "playwright": "^1.59.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
